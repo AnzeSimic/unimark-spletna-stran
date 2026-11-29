@@ -385,6 +385,7 @@ function quickForm() {
     <form class="form-grid" action="${FORM_ACTION}" method="POST" data-inquiry novalidate>${hidden("Hitro povpraševanje prek unimark.si")}
       ${field(`${p}-name`, "Ime in priimek", nameInput(`${p}-name`))}
       ${field(`${p}-phone`, "Telefon", phoneInput(`${p}-phone`))}
+      ${field(`${p}-email`, "E-pošta", emailInput(`${p}-email`))}
       ${field(`${p}-service`, "Storitev", serviceSelect(`${p}-service`))}
       ${field(`${p}-city`, "Kraj", cityInput(`${p}-city`))}
       ${consentBox(`${p}-consent`)}
@@ -405,6 +406,7 @@ function sideForm(s) {
       <input type="hidden" name="storitev" value="${esc(s.title)}">
       ${field(`${p}-name`, "Ime in priimek", nameInput(`${p}-name`))}
       ${field(`${p}-phone`, "Telefon", phoneInput(`${p}-phone`))}
+      ${field(`${p}-email`, "E-pošta", emailInput(`${p}-email`))}
       ${field(`${p}-city`, "Kraj", cityInput(`${p}-city`))}
       ${field(`${p}-msg`, "Sporočilo", `<textarea id="${p}-msg" name="sporocilo" rows="3" placeholder="Velikost prostora, želeni termin …"></textarea>`, { opt: true })}
       ${consentBox(`${p}-consent`)}
